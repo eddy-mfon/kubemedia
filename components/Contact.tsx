@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowUpRight, Instagram, ArrowRight, Check } from 'lucide-react';
+import { ArrowUpRight, Instagram, Youtube, ArrowRight, Check } from 'lucide-react';
 
 // Custom TikTok Icon component
 const TikTokIcon = ({ size = 24, className = "" }: { size?: number, className?: string }) => (
@@ -132,6 +132,14 @@ const Contact: React.FC = () => {
                   className="flex items-center gap-2 hover:text-brand-beige transition-colors"
                 >
                   <TikTokIcon size={18} /> TikTok
+                </a>
+                <a 
+                  href="https://youtube.com/@kubemedia1?si=OhsT6BIww7lXhBey" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 hover:text-brand-beige transition-colors"
+                >
+                  <Youtube size={18} /> YouTube
                 </a>
               </div>
             </div>
